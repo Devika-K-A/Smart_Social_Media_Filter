@@ -1,0 +1,21 @@
+# Node
+frontend/node_modules/
+node_modules/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Env files
+.env
+
+# Uploads
+uploads/
+
+# DB
+*.db
+*.sqlite3
+
+# IDE
+.vscode/

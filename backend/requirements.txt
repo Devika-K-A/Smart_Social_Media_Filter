@@ -1,0 +1,9 @@
+flask
+flask-cors
+flask-jwt-extended
+bcrypt
+transformers
+torch
+pillow
+numpy
+scikit-learn
